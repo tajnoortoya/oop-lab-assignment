@@ -25,8 +25,13 @@ public class BankAccount {
     {
         return balance;
     }
-    
+    public double calculateInterest(double rate)
+    {
+        return balance * rate / 100;
+        
+    }
 
     
 }
+
 
